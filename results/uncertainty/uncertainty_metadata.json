@@ -1,0 +1,9 @@
+{
+  "model": "RF",
+  "method": "Split conformal prediction",
+  "alpha": 0.05,
+  "n_calibration": 4294,
+  "quantile_rank": 4081,
+  "conformal_quantile_mm": 41.464373075832114,
+  "interval_width_mm": 82.92874615166423
+}

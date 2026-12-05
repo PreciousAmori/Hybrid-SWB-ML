@@ -1,0 +1,45 @@
+# ==================================================
+# BRULE 2016 - PLOT-LEVEL TAW PARAMETERIZATION
+# ==================================================
+
+input_csv: "data/swb_inputs/Brule_ET_irr_precip_AWC2016.csv"
+
+output_csv: "data/swb_outputs/Brule_SWB_AWC2016.csv"
+
+columns:
+  plot: Plot_ID
+  date: Date
+  precip: Precip
+  irrigation: I
+  eta: ETa_SIMS
+
+filters:
+  date_start: "2016-01-01"
+  date_end: "2016-09-30"
+
+  analysis_start: "2016-04-22"
+  analysis_end: "2016-09-30"
+
+  analysis_output_csv: "data/swb_outputs/Brule_SWB_AWC2016_April22_to_Sep30.csv"
+
+runoff:
+  CN: 80
+
+soil:
+  awc_col: AWC
+  awc_units: mm_per_m
+
+taw:
+  method: awc_rootdepth
+  planting_date: "2016-05-24" # Root-growth initiation date, not actual planting date
+  zr_min_m: 0.10
+  zr_max_m: 1.00
+  zr_days_to_max: 53
+  zr_shape: linear
+
+soil_water_balance:
+  swd_init: 0
+
+plot:
+  enabled: true
+  plot_id: B14

@@ -1,0 +1,47 @@
+# ==================================================
+# SCAL 2022 - PLOT-LEVEL TAW PARAMETERIZATION
+# ==================================================
+
+input_csv: "data/swb_inputs/SCAL_ET_irr_precip_AWC2022.csv"
+
+output_csv: "data/swb_outputs/SCAL_SWB_AWC2022.csv"
+
+columns:
+  plot: Plot_ID
+  date: Date
+  precip: Precip
+  irrigation: I
+  eta: ETa_SIMS
+
+filters:
+  date_start: "2022-01-01"
+  date_end:   "2022-09-30"
+
+
+  analysis_start: "2022-05-11"
+  analysis_end:   "2022-09-30"
+
+  analysis_output_csv: "data/swb_outputs/SCAL_SWB_AWC2022_May11_to_Sep30.csv"
+
+
+runoff:
+  CN: 80
+
+soil:
+  awc_col: AWC
+  awc_units: mm_per_m
+
+taw:
+  method: awc_rootdepth
+  planting_date: "2022-05-22" # Root-growth initiation date, not actual planting date
+  zr_min_m: 0.10
+  zr_max_m: 1.00
+  zr_days_to_max: 51
+  zr_shape: linear
+
+soil_water_balance:
+  swd_init: 0
+
+plot:
+  enabled: true
+  plot_id: 48

@@ -1,0 +1,276 @@
+fold,feature,prefilter,selected,reason
+1,Year,True,True,retained
+1,DOY,False,False,correlated with DAP
+1,Month,False,False,correlated with Cum_ETref_mm
+1,Week,False,False,correlated with DAP
+1,Day,True,True,retained
+1,DAP,True,True,retained
+1,unix_ts,False,False,correlated with Year
+1,Easting,True,True,retained
+1,Northing,False,False,correlated with Easting
+1,Elev_m,False,False,correlated with Easting
+1,Slope_deg,True,False,non-positive importance
+1,TWI,True,False,non-positive importance
+1,pct_clay,True,True,retained
+1,pct_sand,True,False,non-positive importance
+1,pct_silt,True,False,non-positive importance
+1,pct_om,True,False,non-positive importance
+1,Ksat_um_s,True,False,non-positive importance
+1,Precip_mm,True,True,retained
+1,Irrigation_mm,True,True,retained
+1,ETref_mm,True,True,retained
+1,RelHum_pct,True,True,retained
+1,WindSpeed_m_s,True,True,retained
+1,SolarRad_MJ_m2_d,True,True,retained
+1,SoilTemp_C_10cm,True,True,retained
+1,T_high_C,True,True,retained
+1,T_low_C,True,True,retained
+1,Cum_Irrigation_mm,True,True,retained
+1,Cum_ETref_mm,True,True,retained
+1,Cum_GDD_base10_Cd,False,False,correlated with DAP
+1,GDD_base10_Cd,True,True,retained
+1,GDD_base4p4_Cd,False,False,correlated with GDD_base10_Cd
+1,SAVI,True,True,retained
+1,savi_is_sentinel,True,True,retained
+1,DSAVI,True,True,retained
+1,VV_median_dB,False,False,correlated with VV_median_last_dB
+1,VH_median_dB,False,False,correlated with VH_median_last_dB
+1,VV_median_last_dB,True,True,retained
+1,VH_median_last_dB,True,True,retained
+1,VVVH_last_dB,True,False,non-positive importance
+1,dVV_median_obs_dB,True,True,retained
+1,dVH_median_obs_dB,True,True,retained
+1,SAR_obs,True,True,retained
+1,SAR_days_since,True,True,retained
+1,SWD_mech,True,True,retained
+1,SWD_prev_mm,True,True,retained
+1,N_kg_ha,True,True,retained
+1,AWC,True,True,retained
+1,DP,True,True,retained
+1,Days_Since_Fert,True,True,retained
+1,ETa_SIMS,True,True,retained
+1,FC,True,True,retained
+1,RO_CN,True,True,retained
+1,WP,True,True,retained
+1,cos_DOY,True,True,retained
+1,sin_DOY,False,False,correlated with DAP
+2,Year,True,True,retained
+2,DOY,False,False,correlated with DAP
+2,Month,False,False,correlated with Cum_ETref_mm
+2,Week,False,False,correlated with DAP
+2,Day,True,True,retained
+2,DAP,True,True,retained
+2,unix_ts,False,False,correlated with Year
+2,Easting,True,True,retained
+2,Northing,False,False,correlated with Easting
+2,Elev_m,False,False,correlated with Easting
+2,Slope_deg,True,True,retained
+2,TWI,True,True,retained
+2,pct_clay,True,True,retained
+2,pct_sand,True,True,retained
+2,pct_silt,True,True,retained
+2,pct_om,True,False,non-positive importance
+2,Ksat_um_s,True,False,non-positive importance
+2,Precip_mm,True,True,retained
+2,Irrigation_mm,True,True,retained
+2,ETref_mm,True,True,retained
+2,RelHum_pct,True,True,retained
+2,WindSpeed_m_s,True,True,retained
+2,SolarRad_MJ_m2_d,True,True,retained
+2,SoilTemp_C_10cm,True,True,retained
+2,T_high_C,True,True,retained
+2,T_low_C,True,True,retained
+2,Cum_Irrigation_mm,True,True,retained
+2,Cum_ETref_mm,True,True,retained
+2,Cum_GDD_base10_Cd,False,False,correlated with DAP
+2,GDD_base10_Cd,True,True,retained
+2,GDD_base4p4_Cd,False,False,correlated with GDD_base10_Cd
+2,SAVI,True,True,retained
+2,savi_is_sentinel,True,True,retained
+2,DSAVI,True,True,retained
+2,VV_median_dB,False,False,correlated with VV_median_last_dB
+2,VH_median_dB,False,False,correlated with VH_median_last_dB
+2,VV_median_last_dB,True,True,retained
+2,VH_median_last_dB,True,True,retained
+2,VVVH_last_dB,True,True,retained
+2,dVV_median_obs_dB,True,True,retained
+2,dVH_median_obs_dB,True,True,retained
+2,SAR_obs,True,True,retained
+2,SAR_days_since,True,True,retained
+2,SWD_mech,True,True,retained
+2,SWD_prev_mm,True,True,retained
+2,N_kg_ha,True,True,retained
+2,AWC,True,True,retained
+2,DP,True,True,retained
+2,Days_Since_Fert,True,True,retained
+2,ETa_SIMS,True,True,retained
+2,FC,True,True,retained
+2,RO_CN,True,True,retained
+2,WP,True,True,retained
+2,cos_DOY,True,True,retained
+2,sin_DOY,False,False,correlated with DAP
+3,Year,True,True,retained
+3,DOY,False,False,correlated with DAP
+3,Month,False,False,correlated with Cum_ETref_mm
+3,Week,False,False,correlated with DAP
+3,Day,True,True,retained
+3,DAP,True,True,retained
+3,unix_ts,False,False,correlated with Year
+3,Easting,True,True,retained
+3,Northing,False,False,correlated with Easting
+3,Elev_m,False,False,correlated with Easting
+3,Slope_deg,True,True,retained
+3,TWI,True,True,retained
+3,pct_clay,False,False,correlated with WP
+3,pct_sand,True,False,non-positive importance
+3,pct_silt,True,False,non-positive importance
+3,pct_om,True,False,non-positive importance
+3,Ksat_um_s,True,False,non-positive importance
+3,Precip_mm,True,True,retained
+3,Irrigation_mm,True,True,retained
+3,ETref_mm,True,True,retained
+3,RelHum_pct,True,True,retained
+3,WindSpeed_m_s,True,True,retained
+3,SolarRad_MJ_m2_d,True,True,retained
+3,SoilTemp_C_10cm,True,True,retained
+3,T_high_C,True,True,retained
+3,T_low_C,True,True,retained
+3,Cum_Irrigation_mm,True,True,retained
+3,Cum_ETref_mm,True,True,retained
+3,Cum_GDD_base10_Cd,False,False,correlated with DAP
+3,GDD_base10_Cd,True,True,retained
+3,GDD_base4p4_Cd,False,False,correlated with GDD_base10_Cd
+3,SAVI,True,True,retained
+3,savi_is_sentinel,True,True,retained
+3,DSAVI,True,True,retained
+3,VV_median_dB,False,False,correlated with VV_median_last_dB
+3,VH_median_dB,False,False,correlated with VH_median_last_dB
+3,VV_median_last_dB,True,True,retained
+3,VH_median_last_dB,True,True,retained
+3,VVVH_last_dB,True,False,non-positive importance
+3,dVV_median_obs_dB,True,True,retained
+3,dVH_median_obs_dB,True,True,retained
+3,SAR_obs,True,True,retained
+3,SAR_days_since,True,True,retained
+3,SWD_mech,True,True,retained
+3,SWD_prev_mm,True,True,retained
+3,N_kg_ha,True,True,retained
+3,AWC,True,True,retained
+3,DP,True,True,retained
+3,Days_Since_Fert,True,True,retained
+3,ETa_SIMS,True,True,retained
+3,FC,True,True,retained
+3,RO_CN,True,True,retained
+3,WP,True,True,retained
+3,cos_DOY,True,True,retained
+3,sin_DOY,False,False,correlated with DAP
+4,Year,True,True,retained
+4,DOY,False,False,correlated with DAP
+4,Month,False,False,correlated with Cum_ETref_mm
+4,Week,False,False,correlated with DAP
+4,Day,True,True,retained
+4,DAP,True,True,retained
+4,unix_ts,False,False,correlated with Year
+4,Easting,True,True,retained
+4,Northing,False,False,correlated with Easting
+4,Elev_m,False,False,correlated with Easting
+4,Slope_deg,True,True,retained
+4,TWI,True,True,retained
+4,pct_clay,True,True,retained
+4,pct_sand,True,True,retained
+4,pct_silt,True,True,retained
+4,pct_om,True,True,retained
+4,Ksat_um_s,True,True,retained
+4,Precip_mm,True,True,retained
+4,Irrigation_mm,True,True,retained
+4,ETref_mm,True,True,retained
+4,RelHum_pct,True,True,retained
+4,WindSpeed_m_s,True,True,retained
+4,SolarRad_MJ_m2_d,True,True,retained
+4,SoilTemp_C_10cm,True,True,retained
+4,T_high_C,True,True,retained
+4,T_low_C,True,True,retained
+4,Cum_Irrigation_mm,True,True,retained
+4,Cum_ETref_mm,True,True,retained
+4,Cum_GDD_base10_Cd,False,False,correlated with DAP
+4,GDD_base10_Cd,True,True,retained
+4,GDD_base4p4_Cd,False,False,correlated with GDD_base10_Cd
+4,SAVI,True,True,retained
+4,savi_is_sentinel,True,True,retained
+4,DSAVI,True,True,retained
+4,VV_median_dB,False,False,correlated with VV_median_last_dB
+4,VH_median_dB,False,False,correlated with VH_median_last_dB
+4,VV_median_last_dB,True,True,retained
+4,VH_median_last_dB,True,True,retained
+4,VVVH_last_dB,True,False,non-positive importance
+4,dVV_median_obs_dB,True,True,retained
+4,dVH_median_obs_dB,True,True,retained
+4,SAR_obs,True,True,retained
+4,SAR_days_since,True,True,retained
+4,SWD_mech,True,True,retained
+4,SWD_prev_mm,True,True,retained
+4,N_kg_ha,True,True,retained
+4,AWC,True,True,retained
+4,DP,True,True,retained
+4,Days_Since_Fert,True,True,retained
+4,ETa_SIMS,True,True,retained
+4,FC,True,True,retained
+4,RO_CN,True,True,retained
+4,WP,True,True,retained
+4,cos_DOY,True,True,retained
+4,sin_DOY,False,False,correlated with DAP
+5,Year,True,True,retained
+5,DOY,False,False,correlated with DAP
+5,Month,False,False,correlated with Cum_ETref_mm
+5,Week,False,False,correlated with DAP
+5,Day,True,True,retained
+5,DAP,True,True,retained
+5,unix_ts,False,False,correlated with Year
+5,Easting,True,True,retained
+5,Northing,False,False,correlated with Easting
+5,Elev_m,False,False,correlated with Easting
+5,Slope_deg,True,True,retained
+5,TWI,True,True,retained
+5,pct_clay,False,False,correlated with WP
+5,pct_sand,True,True,retained
+5,pct_silt,True,True,retained
+5,pct_om,True,False,non-positive importance
+5,Ksat_um_s,True,True,retained
+5,Precip_mm,True,True,retained
+5,Irrigation_mm,True,True,retained
+5,ETref_mm,True,True,retained
+5,RelHum_pct,True,True,retained
+5,WindSpeed_m_s,True,True,retained
+5,SolarRad_MJ_m2_d,True,True,retained
+5,SoilTemp_C_10cm,True,True,retained
+5,T_high_C,True,True,retained
+5,T_low_C,True,True,retained
+5,Cum_Irrigation_mm,True,True,retained
+5,Cum_ETref_mm,True,True,retained
+5,Cum_GDD_base10_Cd,False,False,correlated with DAP
+5,GDD_base10_Cd,True,True,retained
+5,GDD_base4p4_Cd,False,False,correlated with GDD_base10_Cd
+5,SAVI,True,True,retained
+5,savi_is_sentinel,True,True,retained
+5,DSAVI,True,True,retained
+5,VV_median_dB,False,False,correlated with VV_median_last_dB
+5,VH_median_dB,False,False,correlated with VH_median_last_dB
+5,VV_median_last_dB,True,True,retained
+5,VH_median_last_dB,True,True,retained
+5,VVVH_last_dB,True,False,non-positive importance
+5,dVV_median_obs_dB,True,True,retained
+5,dVH_median_obs_dB,True,True,retained
+5,SAR_obs,True,True,retained
+5,SAR_days_since,True,True,retained
+5,SWD_mech,True,True,retained
+5,SWD_prev_mm,True,True,retained
+5,N_kg_ha,True,True,retained
+5,AWC,True,True,retained
+5,DP,True,True,retained
+5,Days_Since_Fert,True,True,retained
+5,ETa_SIMS,True,True,retained
+5,FC,True,True,retained
+5,RO_CN,True,True,retained
+5,WP,True,True,retained
+5,cos_DOY,True,True,retained
+5,sin_DOY,False,False,correlated with DAP

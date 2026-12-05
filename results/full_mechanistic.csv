@@ -1,0 +1,2 @@
+run_tag,feature_mode,feature_set,model,n_calibration,n_test_internal,internal_r2,internal_rmse,internal_mae,internal_bias_y_minus_yhat,n_test_external,external_r2,external_rmse,external_mae,external_bias_y_minus_yhat
+mechanistic,full,mechanistic,SWB,4294,8614,0.3662427267580658,33.40066688690164,23.695161901163363,-14.52328740325676,2900,0.42742223548368363,33.907260442272516,23.814821703280984,-7.27242194880252

@@ -1,0 +1,16 @@
+run_tag,feature_mode,feature_set,model,fold,cv_rmse,cv_r2
+loso_northplatte_hybrid,full,full,RF,1,13.434213562217556,0.8701413808874865
+loso_northplatte_hybrid,full,full,RF,2,13.839461993946363,0.8763638563502391
+loso_northplatte_hybrid,full,full,RF,3,13.957286175293502,0.8817854994808174
+loso_northplatte_hybrid,full,full,RF,4,14.416579428731188,0.8964728655599904
+loso_northplatte_hybrid,full,full,RF,5,15.923021881267125,0.8194873381150642
+loso_northplatte_hybrid,full,full,GB,1,14.389205190862143,0.8510227696961814
+loso_northplatte_hybrid,full,full,GB,2,13.863381034243362,0.8759361210163529
+loso_northplatte_hybrid,full,full,GB,3,14.805341797073325,0.8669834556262925
+loso_northplatte_hybrid,full,full,GB,4,15.093273495201096,0.8865259335718189
+loso_northplatte_hybrid,full,full,GB,5,17.18344235001583,0.789778550121148
+loso_northplatte_hybrid,full,full,XGB,1,13.112141680028175,0.876293206240527
+loso_northplatte_hybrid,full,full,XGB,2,13.973174369191705,0.8739632508487993
+loso_northplatte_hybrid,full,full,XGB,3,13.767208161721408,0.8849833952446519
+loso_northplatte_hybrid,full,full,XGB,4,13.844347419820217,0.9045282873087608
+loso_northplatte_hybrid,full,full,XGB,5,16.17198630387857,0.8137983966184632

@@ -1,0 +1,56 @@
+feature_raw,feature_label,mean_abs_shap,importance_pct,group
+SWD_mech,Mechanistic SWD,10.265345354937445,21.50516502051677,Mechanistic hydrology
+SWD_prev_mm,Previous-day mechanistic SWD,6.208660652872418,13.00670043528452,Mechanistic hydrology
+Cum_GDD_base10_Cd,Cumulative GDD,3.7721009099900975,7.902281875432616,Crop & temporal
+Cum_ETref_mm,Cumulative reference ET,2.744027976412074,5.748542539318781,Meteorological
+Week,Week,2.234830652459927,4.681810529729886,Crop & temporal
+DAP,Days after planting,1.7930983398809586,3.756412898335428,Crop & temporal
+Days_Since_Fert,Days since fertilization,1.589698956243659,3.3303057232770024,Management
+unix_ts,Unix timestamp,1.5627313942836405,3.273810607905918,Crop & temporal
+AWC,Available water capacity,1.5465019619900695,3.2398111069057234,Soil properties
+sin_DOY,sin_DOY,1.3256317834039302,2.77710386478441,Crop & temporal
+Northing,Northing,1.2960188973834654,2.7150669845251847,Spatial location
+DOY,Day of year,1.050382532116061,2.2004763509451166,Crop & temporal
+Easting,Easting,0.9368636933998182,1.9626624951885705,Spatial location
+Elev_m,Elevation,0.8839260581821516,1.8517619320034968,Topographic properties
+RelHum_pct,Relative humidity,0.8291791204608859,1.7370710093549475,Meteorological
+Cum_Irrigation_mm,Cumulative irrigation,0.7762111600761206,1.6261069171116511,Management
+WP,Wilting point,0.5333629443646726,1.117357257627392,Soil properties
+pct_clay,Clay content,0.5180906261030923,1.0853628421347692,Soil properties
+SAVI,SAVI,0.5113673523953307,1.0712780641205577,Remote sensing
+FC,Field capacity,0.5028442309356793,1.0534227336721227,Soil properties
+Year,Year,0.4983058338689593,1.043915116103124,Crop & temporal
+Slope_deg,Slope,0.4493282877743785,0.9413106566674436,Topographic properties
+TWI,Topographic wetness index,0.4425950549918113,0.927205015103128,Topographic properties
+savi_is_sentinel,Optical sensor indicator,0.4231869161072634,0.8865463509255452,Remote sensing
+pct_silt,Silt content,0.4183872084739951,0.8764913063912644,Soil properties
+SoilTemp_C_10cm,Soil temperature (10 cm),0.4183469036098583,0.8764068705808341,Meteorological
+VH_median_last_dB,VH backscatter (last),0.4145946076767844,0.8685460787168998,Remote sensing
+cos_DOY,cos_DOY,0.3804771404080285,0.797072422612015,Crop & temporal
+VV_median_last_dB,VV backscatter (last),0.3112295696207089,0.6520037098156205,Remote sensing
+Day,Day,0.2981771063227627,0.6246597318547072,Crop & temporal
+ETref_mm,Reference ET,0.2647113176638123,0.5545512958724427,Meteorological
+ETa_SIMS,SIMS ETa,0.235736200293306,0.4938504953638779,Remote sensing
+pct_sand,Sand content,0.2340241469475139,0.4902638659371848,Soil properties
+DSAVI,DSAVI,0.2165521247438384,0.4536612278631086,Remote sensing
+Ksat_um_s,Hydraulic conductivity,0.2004639174757565,0.4199575832002461,Soil properties
+N_kg_ha,Nitrogen rate,0.1973454962655087,0.4134247135878658,Management
+Precip_mm,Precipitation,0.1682273940063632,0.3524243699544175,Meteorological
+Month,Month,0.1657296127895585,0.3471916967812061,Crop & temporal
+SolarRad_MJ_m2_d,Solar radiation,0.1355037217869539,0.2838706148859417,Meteorological
+DP,Deep percolation,0.1249267544519026,0.2617126240836655,Mechanistic hydrology
+dVH_median_obs_dB,ΔVH,0.1213399572731295,0.2541985402844742,Remote sensing
+dVV_median_obs_dB,ΔVV,0.1148781358380374,0.2406614860997428,Remote sensing
+T_high_C,Maximum temperature,0.1080796312461385,0.226419104758797,Meteorological
+VVVH_last_dB,VV–VH difference,0.1040428880695794,0.2179624162446015,Remote sensing
+SAR_days_since,Days since SAR,0.0826892794437012,0.1732281319701646,Remote sensing
+T_low_C,Minimum temperature,0.0778358849094685,0.1630606172144973,Meteorological
+pct_om,Organic matter,0.0562934046119185,0.1179306602835093,Soil properties
+GDD_base10_Cd,GDD_base10_Cd,0.0528701288103774,0.1107591420853929,Crop & temporal
+WindSpeed_m_s,Wind speed,0.0365573347030142,0.0765850040418222,Meteorological
+GDD_base4p4_Cd,GDD_base4p4_Cd,0.0361809342823384,0.0757964720557521,Crop & temporal
+RO_CN,Runoff,0.0354948377684505,0.0743591488833697,Mechanistic hydrology
+Irrigation_mm,Irrigation,0.0216280531723565,0.0453092259891994,Management
+VH_median_dB,VH backscatter,0.0030996755453141,0.0064935987837933,Remote sensing
+VV_median_dB,VV backscatter,0.0028135860586329,0.0058942617513813,Remote sensing
+SAR_obs,SAR acquisition flag,0.0017973190946987,0.0037652550780897,Remote sensing

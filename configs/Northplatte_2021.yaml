@@ -1,0 +1,46 @@
+# ==================================================
+# NORTHPLATTE 2021 - PLOT-LEVEL TAW PARAMETERIZATION
+# ==================================================
+
+input_csv: "data/swb_inputs/Northplatte_ET_irr_precip_AWC2021.csv"
+
+output_csv: "data/swb_outputs/Northplatte_SWB_AWC2021.csv"
+
+columns:
+  plot: Plot_ID
+  date: Date
+  precip: Precip
+  irrigation: I
+  eta: ETa_SIMS
+
+filters:
+  date_start: "2021-01-01"
+  date_end:   "2021-09-30"
+
+  analysis_start: "2021-05-01"
+  analysis_end:   "2021-09-30"
+
+  analysis_output_csv: "data/swb_outputs/Northplatte_SWB_AWC2021_May1_to_Sep30.csv"
+
+
+runoff:
+  CN: 80
+
+soil:
+  awc_col: AWC
+  awc_units: mm_per_m
+
+taw:
+  method: awc_rootdepth
+  planting_date: "2021-06-13" # Root-growth initiation date, not actual planting date
+  zr_min_m: 0.10
+  zr_max_m: 1.00
+  zr_days_to_max: 46
+  zr_shape: linear
+
+soil_water_balance:
+  swd_init: 0
+
+plot:
+  enabled: true
+  plot_id: 11301

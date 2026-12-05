@@ -1,0 +1,9 @@
+{
+  "model_path": "/content/drive/MyDrive/ProjectModeling_Revisions/models/RF_full_hybrid_tuned.joblib",
+  "algorithm": "RandomForestRegressor",
+  "dataset": "/content/ml_data/ml_ready_hybrid",
+  "n_train": 29962,
+  "n_shap_sample": 3000,
+  "n_features": 55,
+  "random_state": 42
+}

@@ -1,0 +1,46 @@
+# ==================================================
+# IRT 2020 - PLOT-LEVEL TAW PARAMETERIZATION
+# ==================================================
+
+input_csv: "data/swb_inputs/IRT_ET_irr_precip_AWC2020.csv"
+
+output_csv: "data/swb_outputs/IRT_SWB_AWC2020.csv"
+
+columns:
+  plot: Plot_ID
+  date: Date
+  precip: Precip
+  irrigation: I
+  eta: ETa_SIMS
+
+filters:
+  date_start: "2020-01-01"
+  date_end:   "2020-09-30"
+
+  analysis_start: "2020-04-17"
+  analysis_end:   "2020-09-30"
+
+  analysis_output_csv: "data/swb_outputs/IRT_SWB_AWC2020_April17_to_Sep30.csv"
+
+
+runoff:
+  CN: 80
+
+soil:
+  awc_col: AWC
+  awc_units: mm_per_m
+
+taw:
+  method: awc_rootdepth
+  planting_date: "2020-05-02" # Root-growth initiation date, not actual planting date
+  zr_min_m: 0.10
+  zr_max_m: 1.00
+  zr_days_to_max: 60
+  zr_shape: linear
+
+soil_water_balance:
+  swd_init: 0
+
+plot:
+  enabled: true
+  plot_id: 128

@@ -1,0 +1,25 @@
+# Hybrid Mechanistic-Machine Learning Framework
+# Reference Python environment: Python 3.13.18
+
+# Numerical computing and data processing
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+
+# Machine learning
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+
+# Model interpretability
+shap==0.54.1
+
+# Scientific visualization
+matplotlib==3.10.0
+
+# Data storage and configuration
+pyarrow==23.0.1
+PyYAML==6.0.4
+openpyxl==3.1.5
+psutil==5.9.5

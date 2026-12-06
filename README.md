@@ -100,8 +100,10 @@ pip install -r requirements-manuscript.txt
 ```
 
 The dependency files record the principal package versions used in
-the reference environment. Installation in a separate clean environment
-has not yet been independently verified.
+the reference environment. Successful installation of all pinned
+dependencies and runtime imports has also been verified in a separate
+Windows environment using Python 3.13.17 and an isolated virtual
+environment.
 
 ## Reproducibility Workflow
 
@@ -167,8 +169,9 @@ src/train_models_LOSO.py
 Environment variables control the feature configuration, processed
 data directories, experiment identifiers, and output directories.
 
-The final execution notebook will provide the complete sequence
-of experiment-specific settings.
+The accompanying execution notebook provides the sequence of
+experiment-specific settings and computational workflows used
+in the reference experiments.
 
 ### 4. Mechanistic Baseline and Ablation Analysis
 
@@ -254,12 +257,56 @@ ownership, institutional, and project requirements.
 
 ## Reproducibility Status
 
-- Mechanistic SWB execution: verified for all ten field-years.
-- Mechanistic SWB numerical equivalence: verified.
-- Python script syntax validation: completed.
-- Reference computational experiments: conducted in Google Colab.
-- Independent end-to-end execution from the repository: pending.
-- Clean-environment dependency installation: pending.
+A clean-environment functional reproducibility test was conducted on
+December 6, 2026, using a fresh clone of the repository (commit
+`24a2bec`) on a Windows workstation with Python 3.13.17 and an
+isolated virtual environment.
+
+### Completed Verification
+
+- Successful installation of all pinned dependencies and runtime imports.
+- Python script syntax validation.
+- Execution of the mechanistic SWB workflow for all ten field-year
+  configurations.
+- Numerical equivalence of five mechanistic hydrologic variables
+  (current-day SWD, previous-day SWD, surface runoff, deep percolation,
+  and carry-forward balance) across all 45,770 modeled records.
+- Successful completion of all 50 field-year-variable numerical
+  equivalence checks, with a maximum absolute numerical difference
+  of approximately 2.84 × 10⁻¹⁴ mm.
+- Successful regeneration of both principal ML preprocessing
+  configurations (pure ML and hybrid ML).
+- Successful regeneration of all ten leave-one-site-out (LOSO)
+  preprocessing configurations.
+- Verification of partition sizes, predictor counts, shared predictor
+  values, reference targets, cross-validation groups, held-out field
+  exclusion, and complete dataset coverage.
+- Successful reduced-budget training of Random Forest, Gradient
+  Boosting, and XGBoost for both principal ML configurations using
+  five-fold grouped cross-validation and one hyperparameter trial
+  per algorithm.
+- Generation of six trained models, 18 prediction files, and associated
+  evaluation summaries and metadata.
+- Preservation of the original tracked repository contents throughout
+  the verification process.
+
+### Scope and Remaining Verification
+
+The completed tests establish clean-environment functionality of the
+mechanistic SWB, data preprocessing, and principal ML training
+workflows.
+
+Full-budget ML retraining, independent LOSO model retraining, exact
+numerical reproduction of the reported ML performance metrics, and
+comprehensive regeneration of downstream analyses and manuscript
+figures remain to be independently verified.
+
+The reduced-budget training results are intended to verify
+computational functionality rather than reproduce the optimized
+predictive performance reported in the manuscript. The generated
+training outputs were verified for file existence and expected counts;
+prediction contents and evaluation metrics were not independently
+audited during this test.
 
 ## Citation
 
